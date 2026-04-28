@@ -1,0 +1,101 @@
+Date,Province,Municipality,Number_of_Protests,Reason_for_Protest,Month
+2023-10-17,Northern Cape,Springbok,4,Water shortages,2023-10
+2023-03-09,Limpopo,Polokwane,4,Service delivery delays,2023-03
+2023-01-29,Western Cape,Cape Town,4,Water shortages,2023-01
+2023-05-16,North West,Rustenburg,10,Electricity outages,2023-05
+2023-02-01,Northern Cape,Springbok,3,Electricity outages,2023-02
+2023-01-26,KwaZulu-Natal,Pietermaritzburg,7,Corruption,2023-01
+2023-10-25,Eastern Cape,Buffalo City,7,Housing issues,2023-10
+2023-11-18,Western Cape,George,8,Water shortages,2023-11
+2023-05-10,KwaZulu-Natal,Newcastle,5,Service delivery delays,2023-05
+2023-10-26,North West,Mahikeng,5,Service delivery delays,2023-10
+2023-02-05,Limpopo,Giyani,6,Electricity outages,2023-02
+2023-04-05,Eastern Cape,Nelson Mandela Bay,2,Service delivery delays,2023-04
+2023-07-20,KwaZulu-Natal,Newcastle,3,Corruption,2023-07
+2023-01-15,North West,Mahikeng,3,Road conditions,2023-01
+2023-07-10,Northern Cape,Springbok,1,Service delivery delays,2023-07
+2023-04-25,Mpumalanga,Mbombela,5,Road conditions,2023-04
+2023-07-20,KwaZulu-Natal,Newcastle,3,Electricity outages,2023-07
+2023-09-12,Limpopo,Giyani,4,Water shortages,2023-09
+2023-09-18,Mpumalanga,Mbombela,1,Service delivery delays,2023-09
+2023-02-04,Mpumalanga,Mbombela,3,Electricity outages,2023-02
+2023-10-10,Western Cape,Stellenbosch,2,Electricity outages,2023-10
+2023-07-13,Mpumalanga,Mbombela,8,Corruption,2023-07
+2023-05-25,Northern Cape,Springbok,7,Housing issues,2023-05
+2023-03-25,Northern Cape,Springbok,1,Service delivery delays,2023-03
+2023-04-11,Gauteng,Ekurhuleni,9,Corruption,2023-04
+2023-09-06,Mpumalanga,Mbombela,2,Service delivery delays,2023-09
+2023-06-07,Free State,Welkom,9,Water shortages,2023-06
+2023-12-20,Mpumalanga,Emalahleni,5,Electricity outages,2023-12
+2023-06-04,Northern Cape,Kimberley,5,Housing issues,2023-06
+2023-08-10,Eastern Cape,Buffalo City,2,Service delivery delays,2023-08
+2023-07-29,KwaZulu-Natal,Newcastle,2,Corruption,2023-07
+2023-05-02,KwaZulu-Natal,Pietermaritzburg,8,Housing issues,2023-05
+2023-12-10,Northern Cape,Springbok,9,Electricity outages,2023-12
+2023-10-19,Mpumalanga,Emalahleni,10,Electricity outages,2023-10
+2023-05-24,Gauteng,Ekurhuleni,10,Road conditions,2023-05
+2023-07-01,Gauteng,Tshwane,7,Service delivery delays,2023-07
+2023-02-16,Gauteng,Johannesburg,8,Road conditions,2023-02
+2023-01-06,Eastern Cape,Mthatha,6,Electricity outages,2023-01
+2023-09-18,Free State,Welkom,3,Water shortages,2023-09
+2023-03-08,Free State,Welkom,10,Service delivery delays,2023-03
+2023-06-01,Gauteng,Tshwane,1,Water shortages,2023-06
+2023-08-17,Free State,Mangaung,9,Housing issues,2023-08
+2023-08-26,Limpopo,Thohoyandou,10,Road conditions,2023-08
+2023-07-17,North West,Rustenburg,5,Service delivery delays,2023-07
+2023-09-19,Northern Cape,Upington,3,Water shortages,2023-09
+2023-01-18,Free State,Welkom,7,Water shortages,2023-01
+2023-01-22,North West,Rustenburg,6,Corruption,2023-01
+2023-11-11,Eastern Cape,Buffalo City,1,Water shortages,2023-11
+2023-09-19,Mpumalanga,Secunda,10,Road conditions,2023-09
+2023-02-10,Western Cape,George,3,Corruption,2023-02
+2023-02-12,Western Cape,Cape Town,9,Service delivery delays,2023-02
+2023-11-12,Mpumalanga,Secunda,7,Service delivery delays,2023-11
+2023-07-11,Limpopo,Polokwane,4,Water shortages,2023-07
+2023-06-25,Eastern Cape,Buffalo City,9,Electricity outages,2023-06
+2023-02-27,Gauteng,Johannesburg,3,Water shortages,2023-02
+2023-12-27,North West,Mahikeng,8,Housing issues,2023-12
+2023-06-22,Mpumalanga,Secunda,5,Electricity outages,2023-06
+2023-04-17,Free State,Bethlehem,5,Corruption,2023-04
+2023-09-12,Western Cape,Stellenbosch,1,Electricity outages,2023-09
+2023-04-05,Free State,Mangaung,3,Electricity outages,2023-04
+2023-03-16,Gauteng,Ekurhuleni,6,Road conditions,2023-03
+2023-05-01,Mpumalanga,Mbombela,10,Electricity outages,2023-05
+2023-08-07,Western Cape,Stellenbosch,9,Electricity outages,2023-08
+2023-05-29,Eastern Cape,Nelson Mandela Bay,5,Water shortages,2023-05
+2023-10-31,Limpopo,Thohoyandou,2,Electricity outages,2023-10
+2023-11-28,Free State,Welkom,5,Housing issues,2023-11
+2023-03-29,Limpopo,Thohoyandou,7,Water shortages,2023-03
+2023-10-24,Eastern Cape,Nelson Mandela Bay,8,Water shortages,2023-10
+2023-09-04,North West,Mahikeng,7,Water shortages,2023-09
+2023-05-05,Eastern Cape,Buffalo City,6,Road conditions,2023-05
+2023-03-27,Free State,Bethlehem,9,Road conditions,2023-03
+2023-10-10,Western Cape,George,5,Road conditions,2023-10
+2023-08-08,Eastern Cape,Buffalo City,4,Service delivery delays,2023-08
+2023-06-08,Free State,Bethlehem,10,Corruption,2023-06
+2023-10-21,Limpopo,Thohoyandou,5,Road conditions,2023-10
+2023-11-22,Northern Cape,Upington,10,Road conditions,2023-11
+2023-03-19,Northern Cape,Springbok,2,Water shortages,2023-03
+2023-08-31,KwaZulu-Natal,Newcastle,10,Road conditions,2023-08
+2023-06-05,Western Cape,Cape Town,5,Housing issues,2023-06
+2023-08-05,KwaZulu-Natal,Newcastle,6,Road conditions,2023-08
+2023-01-30,Eastern Cape,Buffalo City,7,Road conditions,2023-01
+2023-08-03,Limpopo,Giyani,9,Housing issues,2023-08
+2023-08-30,Western Cape,Cape Town,5,Water shortages,2023-08
+2023-09-24,Western Cape,George,7,Electricity outages,2023-09
+2023-07-29,Limpopo,Giyani,4,Service delivery delays,2023-07
+2023-09-28,KwaZulu-Natal,Pietermaritzburg,4,Service delivery delays,2023-09
+2023-02-24,Limpopo,Thohoyandou,10,Service delivery delays,2023-02
+2023-01-16,Mpumalanga,Secunda,7,Housing issues,2023-01
+2023-09-13,Eastern Cape,Mthatha,1,Service delivery delays,2023-09
+2023-12-09,Eastern Cape,Nelson Mandela Bay,1,Housing issues,2023-12
+2023-07-06,Gauteng,Johannesburg,3,Electricity outages,2023-07
+2023-04-08,Northern Cape,Kimberley,8,Road conditions,2023-04
+2023-11-11,North West,Rustenburg,9,Corruption,2023-11
+2023-04-18,Eastern Cape,Buffalo City,5,Corruption,2023-04
+2023-12-02,Limpopo,Giyani,3,Service delivery delays,2023-12
+2023-04-15,KwaZulu-Natal,Pietermaritzburg,6,Water shortages,2023-04
+2023-09-15,Western Cape,Cape Town,3,Electricity outages,2023-09
+2023-10-07,Gauteng,Ekurhuleni,7,Electricity outages,2023-10
+2023-10-25,Eastern Cape,Mthatha,9,Corruption,2023-10
+2023-01-19,Limpopo,Thohoyandou,5,Water shortages,2023-01
